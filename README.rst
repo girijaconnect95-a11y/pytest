@@ -43,8 +43,8 @@
     :alt: Libera chat
 
 
-The ``pytest`` framework makes it easy to write small tests, yet
-scales to support complex functional testing for applications and libraries.
+The pytest framework makes it easy to write small tests, and it also scales to support complex functional testing for applications and libraries.
+
 
 An example of a simple test:
 
